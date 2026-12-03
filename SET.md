@@ -160,10 +160,4 @@ set:webattack> Select a template: 3
 
 Після відправлення форми на шаблонній сторінці в терміналі SET фіксується перехоплення POST-запиту (`[*] WE GOT A HIT!`). На відміну від клонованої сторінки LinkedIn, вбудований шаблон використовує стандартні HTML-поля (`session[username_or_email]` та `session[password]`), завдяки чому утиліта коректно розпізнає та виводить введені дані у відкритому вигляді (`plain text`):
 
-```text
-[*] WE GOT A HIT! Printing the output:
-POSSIBLE USERNAME FIELD FOUND: session[username_or_email]=TestUsername
-POSSIBLE PASSWORD FIELD FOUND: session[password]=TestPassword
-```
-
 <img width="716" height="59" alt="image" src="https://github.com/user-attachments/assets/4ea8fd5d-6173-4d75-96ee-5d416123cfe3" />
