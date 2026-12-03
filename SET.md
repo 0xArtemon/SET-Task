@@ -138,3 +138,32 @@ set:webattack> IP address for the POST back in Harvester/Tabnabbing: 127.0.0.1
 
 Після підтвердження IP-адреси утиліта відкриває список вбудованих статичних вебшаблонів для вибору цільової сторінки.
 
+### 12. Вибір готового вебшаблону (Twitter)
+
+У списку вбудованих шаблонів (`Java Required`, `Google`, `Twitter`) обираємо пункт **3. Twitter**:
+
+```text
+set:webattack> Select a template: 3
+```
+
+Після вибору шаблону SET розгортає локальну статичну сторінку авторизації з класичною HTML-формою (без клієнтського шифрування чи складних API-запитів) та запускає сервер перехоплення на 80-му порту. Також утиліта інформує, що за потреби адресу перенаправлення після відправлення форми можна налаштувати у конфігураційному файлі `/etc/setoolkit/set.config` (параметри `HARVESTER_REDIRECT` та `HARVESTER_URL`).
+
+<img width="1112" height="466" alt="image" src="https://github.com/user-attachments/assets/81aab6ed-c488-429a-a027-e90d3ce88b69" />
+
+### 13. Введення тестових облікових даних на шаблонній сторінці
+
+Переходимо у браузері за локальною адресою `http://127.0.0.1`, де відкривається розгорнута шаблонна сторінка входу Twitter. Для перевірки перехоплення вводимо тестовий логін (`TestUsername`) та пароль у відповідні поля форми та натискаємо кнопку **Sign in**:
+
+<img width="1600" height="626" alt="image" src="https://github.com/user-attachments/assets/018ff32d-1f02-4e29-92d5-71804f571f15" />
+
+### 14. Отримання облікових даних у відкритому вигляді
+
+Після відправлення форми на шаблонній сторінці в терміналі SET фіксується перехоплення POST-запиту (`[*] WE GOT A HIT!`). На відміну від клонованої сторінки LinkedIn, вбудований шаблон використовує стандартні HTML-поля (`session[username_or_email]` та `session[password]`), завдяки чому утиліта коректно розпізнає та виводить введені дані у відкритому вигляді (`plain text`):
+
+```text
+[*] WE GOT A HIT! Printing the output:
+POSSIBLE USERNAME FIELD FOUND: session[username_or_email]=TestUsername
+POSSIBLE PASSWORD FIELD FOUND: session[password]=TestPassword
+```
+
+<img width="716" height="59" alt="image" src="https://github.com/user-attachments/assets/4ea8fd5d-6173-4d75-96ee-5d416123cfe3" />
