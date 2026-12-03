@@ -24,7 +24,7 @@ set> 1
 
 Після підтвердження відкривається підменю з переліком доступних векторів атак, таких як фішингові розсилки, атаки через вебсайти, створення шкідливих носіїв тощо.
 
-<img width="864" height="536" alt="image" src="https://github.com/user-attachments/assets/920040d5-37a2-47e7-bfc3-083f802b1999" />
+<img width="1129" height="478" alt="image" src="https://github.com/user-attachments/assets/915d1d17-e174-4bb0-84b4-2a25f7ca28a0" />
 
 ### 3. Вибір вектора веб-атак (Website Attack Vectors)
 
@@ -34,9 +34,9 @@ set> 1
 set> 2
 ```
 
-Після цього відкривається модуль веб-атак (`Web Attack module`) із коротким описом доступних методів, серед яких клонування сайтів для збору облікових даних (`Credential Harvester`), підміна вкладок (`TabNabbing`) та використання експлойтів.
+<img width="1134" height="537" alt="image" src="https://github.com/user-attachments/assets/442d8246-5f5a-4d48-8737-abb2309ad8c9" />
 
-<img width="1276" height="507" alt="image" src="https://github.com/user-attachments/assets/636d350c-0485-4676-8b81-4ca3ced85437" />
+Після цього відкривається модуль веб-атак (`Web Attack module`) із коротким описом доступних методів, серед яких клонування сайтів для збору облікових даних (`Credential Harvester`), підміна вкладок (`TabNabbing`) та використання експлойтів.
 
 ### 4. Вибір методу збору облікових даних (Credential Harvester Attack Method)
 
@@ -46,9 +46,9 @@ set> 2
 set:webattack> 3
 ```
 
-Після вибору цього пункту відкривається меню налаштування способу створення фішингової сторінки: використання готових шаблонів (`Web Templates`), повне клонування обраного сайту (`Site Cloner`) або імпорт власної HTML-сторінки (`Custom Import`).
+<img width="1544" height="446" alt="image" src="https://github.com/user-attachments/assets/015c6081-8591-473f-8bc7-7c5c8b9473e3" />
 
-<img width="619" height="277" alt="image" src="https://github.com/user-attachments/assets/4305d6d8-9f6b-4b9e-b3aa-481b1d1c4267" />
+Після вибору цього пункту відкривається меню налаштування способу створення фішингової сторінки: використання готових шаблонів (`Web Templates`), повне клонування обраного сайту (`Site Cloner`) або імпорт власної HTML-сторінки (`Custom Import`).
 
 ### 5. Вибір режиму клонування сайту (Site Cloner)
 
@@ -58,9 +58,9 @@ set:webattack> 3
 set:webattack> 2
 ```
 
-Після підтвердження вибору інструмент переходить до етапу налаштування мережевих параметрів — запиту IP-адреси хоста для прийому перехоплених даних (POST-запитів) та URL-адреси цільової сторінки для клонування.
+<img width="775" height="279" alt="image" src="https://github.com/user-attachments/assets/dc135f6f-9584-420c-8a68-8cd6ec71aa70" />
 
-<img width="667" height="276" alt="image" src="https://github.com/user-attachments/assets/919e7369-e613-4425-9534-49c99b2c7f78" />
+Після підтвердження вибору інструмент переходить до етапу налаштування мережевих параметрів — запиту IP-адреси хоста для прийому перехоплених даних (POST-запитів) та URL-адреси цільової сторінки для клонування.
 
 ### 6. Вказування IP-адреси для прийому перехоплених даних
 
@@ -70,9 +70,9 @@ set:webattack> 2
 set:webattack> IP address for the POST back in Harvester/Tabnabbing: 127.0.0.1
 ```
 
-Після підтвердження IP-адреси утиліта переходить до запиту URL-адреси цільового вебресурсу, який необхідно клонувати.
+<img width="800" height="332" alt="image" src="https://github.com/user-attachments/assets/6c92dbba-f245-4d70-b472-d6e3d83e3ee3" />
 
-<img width="922" height="349" alt="image" src="https://github.com/user-attachments/assets/17b850e3-e2fa-4f6a-a5b1-75c7d6494b38" />
+Після підтвердження IP-адреси утиліта переходить до запиту URL-адреси цільового вебресурсу, який необхідно клонувати.
 
 ### 7. Введення URL-адреси цільової сторінки та запуск вебсервера
 
