@@ -79,7 +79,7 @@ set:webattack> IP address for the POST back in Harvester/Tabnabbing: 127.0.0.1
 На наступному кроці вказуємо повну URL-адресу сторінки авторизації LinkedIn, яку потрібно клонувати:
 
 ```text
-set:webattack> Enter the url to clone: https://linkedin.com
+set:webattack> Enter the url to clone: https://www.linkedin.com/login/
 ```
 
 Після підтвердження SET завантажує вихідний код сторінки, автоматично модифікує обробник форми авторизації та запускає локальний вебсервер для збору даних на 80-му порту (`Credential Harvester is running on port 80`). Термінал переходить у режим очікування вхідних підключень та POST-запитів від користувачів.
